@@ -1,4 +1,4 @@
-### Player Database Usage Guidelines:
+### Usage Guidelines:
 
 1. **Accessing Player Data:**
    - Use authorized methods or API endpoints to access player data within the database. Respect permissions and access levels assigned to different user roles.
