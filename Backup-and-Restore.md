@@ -1,6 +1,6 @@
 ---
-
-### Guidelines: Data Backup Generation
+## Data Backup Generation
+### Guidelines
 
 1. **Configuration and Setup:**
    - **Frequency:** Select backup frequency based on data importance and change frequency.
